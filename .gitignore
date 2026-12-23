@@ -1,0 +1,17 @@
+# Secrets: real settings stay on this machine. Commit only the .example files.
+api/config.php
+sql/setup.sql
+
+# Runtime data written by the app
+data/*.json
+data/*.lock
+
+# Dependencies (npm install)
+node_modules/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log

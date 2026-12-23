@@ -1,0 +1,4 @@
+# Only reports.php, tomtom.php and congestion.php are public.
+<FilesMatch "^(config|db|tomtom_lib)\.php$">
+  Require all denied
+</FilesMatch>

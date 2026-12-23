@@ -1,0 +1,3 @@
+DirectoryIndex index.php
+# Build tooling (npm run build) is not part of the site.
+RedirectMatch 404 /(node_modules|package(-lock)?\.json|assets/tailwind\.css)

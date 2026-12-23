@@ -1,0 +1,13 @@
+{
+  "name": "roadwatch-perth",
+  "private": true,
+  "description": "Builds assets/app.css from assets/tailwind.css with Tailwind CSS.",
+  "scripts": {
+    "build": "tailwindcss -i assets/tailwind.css -o assets/app.css --minify",
+    "watch": "tailwindcss -i assets/tailwind.css -o assets/app.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
