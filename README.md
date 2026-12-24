@@ -1,5 +1,17 @@
 # Roadwatch Perth
 
+A live traffic dashboard for Perth and Western Australia: a 3D map with live traffic flow, road closures and incidents, community reports, congestion history, route planning and place search.
+
+![Roadwatch dashboard, dark theme](docs/screenshots/dashboard-dark.webp)
+
+| Light theme | 3D satellite view |
+|---|---|
+| ![Light theme](docs/screenshots/dashboard-light.webp) | ![3D buildings over Esri satellite imagery, Perth CBD](docs/screenshots/satellite-3d.webp) |
+| **Search with suggestions** | **Route planner** |
+| ![Search suggestions for places and live reports](docs/screenshots/search.webp) | ![Route options from Perth Airport to Fremantle with reports along each route](docs/screenshots/route.webp) |
+
+<p align="center"><img src="docs/screenshots/mobile.webp" alt="Roadwatch on a phone" width="280"></p>
+
 A PHP app. Put the folder in `C:\xampp\htdocs\traffic`, start Apache in the XAMPP Control Panel, and open http://localhost/traffic/. Without XAMPP, `php -S 127.0.0.1:8000` from this folder also works.
 
 Files:
